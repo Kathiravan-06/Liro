@@ -96,15 +96,7 @@ Move Forward     Turn Left
 
 # 🧠 Working Principle
 
-The robot continuously reads input from two infrared sensors mounted at the front of the chassis.
-
-Each sensor emits infrared light and measures the reflected signal.
-
-- A **white surface reflects more IR light**.
-- A **black line absorbs more IR light**.
-
-The Arduino reads the digital outputs of both sensors and decides the movement of the robot.
-
+Two front-mounted infrared (IR) sensors detect reflected IR light—high on white surfaces and low on the black line—sending digital signals to the Arduino. Comparing both sensor inputs, the Arduino drives the motors to steer left, right, forward, or stop so the robot tracks the line automatically.
 
 # 🔌 Hardware Connections
 
