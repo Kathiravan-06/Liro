@@ -32,7 +32,7 @@ This project demonstrates practical applications of embedded systems, robotics, 
 - 🎯 Differential drive mechanism
 - 🔋 Battery-powered operation
 - 🔧 Arduino Uno compatible
-- 💻 Modular and beginner-friendly code
+- 💻 Beginner-friendly code
 - 📈 Easy to modify and upgrade
 
 
