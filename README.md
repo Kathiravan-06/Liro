@@ -47,8 +47,9 @@ This project demonstrates practical applications of embedded systems, robotics, 
 | Robot Chassis | 1 |
 | Wheels | 2 |
 | Caster Wheel | 1 |
-| Battery Pack | 1 |
+| Battery Holder | 1 |
 | Jumper Wires | As Required |
+| Battery | 3 |
 <img width="1536" height="1024" alt="ChatGPT Image Jul 22, 2026, 09_51_42 PM" src="https://github.com/user-attachments/assets/ce477655-1048-448b-8f2f-5015772a0692" />
 
 
